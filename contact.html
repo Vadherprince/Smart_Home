@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Smart Home Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-home"></i>
+                <span>Smart<span class="highlight">Home</span></span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="booking.html" class="btn-book">Book Now</a></li>
+            </ul>
+            
+            <div class="hamburger" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Header -->
+    <section class="contact-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p class="subtitle">We're here to help. Get in touch with us today!</p>
+        </div>
+    </section>
+
+    <!-- Contact Grid -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Send Us a Message</h2>
+                    <form id="contactForm" onsubmit="return validateContactForm(event)">
+                        <div class="form-group">
+                            <label for="contactName">Your Name *</label>
+                            <input type="text" id="contactName" placeholder="Enter your full name" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address *</label>
+                                <input type="email" id="contactEmail" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactPhone">Phone Number</label>
+                                <input type="tel" id="contactPhone" placeholder="Enter your phone number">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <select id="contactSubject" required>
+                                <option value="">Select a subject</option>
+                                <option value="service-inquiry">Service Inquiry</option>
+                                <option value="booking">Booking Request</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" rows="6" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="contactNewsletter">
+                            <label for="contactNewsletter">Subscribe to our newsletter for updates and offers</label>
+                        </div>
+                        
+                        <div id="contactError" class="error-message"></div>
+                        <div id="contactSuccess" class="success-message"></div>
+                        
+                        <button type="submit" class="btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info-container">
+                    <h2>Contact Information</h2>
+                    
+                    <div class="contact-info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Our Address</h3>
+                            <p>Smart Home Services<br>Bhuj, Gujarat<br>India</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Phone Numbers</h3>
+                            <p><strong>Office:</strong> <a href="tel:+917861925654" class="contact-link">+91 7861925654</a><br><strong>Emergency:</strong> <a href="tel:+917861925654" class="contact-link">+91 7861925654</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Email Addresses</h3>
+                            <p><strong>General:</strong> <a href="mailto:info@smarthome.com" class="contact-link">info@smarthome.com</a><br><strong>Support:</strong> <a href="mailto:support@smarthome.com" class="contact-link">support@smarthome.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Business Hours</h3>
+                            <p><strong>Monday - Friday:</strong> 8:00 AM - 8:00 PM<br><strong>Saturday:</strong> 9:00 AM - 6:00 PM<br><strong>Sunday:</strong> 10:00 AM - 4:00 PM<br><strong>Emergency:</strong> 24/7 Available</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links-contact">
+                        <h3>Follow Us</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Find Us Here</h2>
+            <div class="map-placeholder">
+                <p><i class="fas fa-map-marked-alt"></i> Interactive map would appear here in a live website</p>
+                <p class="map-note">For demonstration purposes, this is a placeholder. In a real website, you would integrate Google Maps or similar service.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="contact-faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How quickly can you respond to emergency calls?</h3>
+                    <p>We offer 24/7 emergency service with a response time of typically within 2 hours for urgent situations.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Do you provide free estimates?</h3>
+                    <p>Yes, we provide free, no-obligation estimates for all our services. You can request one through our booking form or by calling us directly.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Are your technicians licensed and insured?</h3>
+                    <p>Absolutely. All our technicians are fully licensed, insured, and background-checked to ensure your safety and satisfaction.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What payment methods do you accept?</h3>
+                    <p>We accept cash, all major credit/debit cards, and mobile payments. Payment is due upon completion of service.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Do you offer any warranties or guarantees?</h3>
+                    <p>Yes, we provide a 30-day service guarantee on all work performed. If you're not satisfied, we'll make it right.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Can I schedule recurring services?</h3>
+                    <p>Definitely! We offer flexible scheduling options including one-time, weekly, bi-weekly, and monthly service plans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Get Started?</h2>
+                <p>Book your service today or contact us for more information</p>
+                <div class="cta-buttons">
+                    <a href="booking.html" class="btn-primary">Book Service</a>
+                    <a href="tel:+917861925654" class="btn-secondary">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Smart Home Services</h3>
+                    <p>Providing trusted and affordable home solutions since 2020</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> <a href="tel:+917861925654">+91 7861925654</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@smarthome.com">info@smarthome.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Smart Home Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

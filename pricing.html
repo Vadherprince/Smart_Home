@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | Smart Home Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-home"></i>
+                <span>Smart<span class="highlight">Home</span></span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="pricing.html" class="active">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html" class="btn-book">Book Now</a></li>
+            </ul>
+        
+            <div class="hamburger" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Pricing Header -->
+    <section class="pricing-header">
+        <div class="container">
+            <h1>Our Pricing</h1>
+            <p class="subtitle">Transparent pricing with no hidden charges</p>
+        </div>
+    </section>
+
+    <!-- Pricing Grid -->
+    <section class="pricing-section">
+        <div class="container">
+            <div class="pricing-grid">
+                <!-- Basic Package -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Basic Service</h3>
+                        <p>Perfect for small repairs</p>
+                    </div>
+                    <div class="card-price">
+                        <span class="price">₹6,999</span>
+                        <span class="period">1/hour</span>
+                    </div>
+                    <div class="card-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 1-hour minimum</li>
+                            <li><i class="fas fa-check"></i> Standard repairs</li>
+                            <li><i class="fas fa-check"></i> Basic diagnostics</li>
+                            <li><i class="fas fa-check"></i> Parts included (up to ₹4,999)</li>
+                            <li><i class="fas fa-times"></i> Emergency service</li>
+                            <li><i class="fas fa-times"></i> Priority scheduling</li>
+                        </ul>
+                    </div>
+                    <a href="booking.html" class="btn-outline">Book Now</a>
+                </div>
+
+                <!-- Standard Package -->
+                <div class="pricing-card featured">
+                    <div class="card-badge">Most Popular</div>
+                    <div class="card-header">
+                        <h3>Standard Service</h3>
+                        <p>Ideal for most home needs</p>
+                    </div>
+                    <div class="card-price">
+                        <span class="price">₹11,999</span>
+                        <span class="period">2/hour</span>
+                    </div>
+                    <div class="card-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 2-hour minimum</li>
+                            <li><i class="fas fa-check"></i> Comprehensive service</li>
+                            <li><i class="fas fa-check"></i> Advanced diagnostics</li>
+                            <li><i class="fas fa-check"></i> Parts included (up to ₹9,999)</li>
+                            <li><i class="fas fa-check"></i> Emergency service available</li>
+                            <li><i class="fas fa-times"></i> Priority scheduling</li>
+                        </ul>
+                    </div>
+                    <a href="booking.html" class="btn-primary">Book Now</a>
+                </div>
+
+                <!-- Premium Package -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Premium Service</h3>
+                        <p>Complete home solutions</p>
+                    </div>
+                    <div class="card-price">
+                        <span class="price">₹16,999</span>
+                        <span class="period">3/hour</span>
+                    </div>
+                    <div class="card-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 3-hour minimum</li>
+                            <li><i class="fas fa-check"></i> Full-service package</li>
+                            <li><i class="fas fa-check"></i> Priority diagnostics</li>
+                            <li><i class="fas fa-check"></i> Parts included (up to ₹18,999)</li>
+                            <li><i class="fas fa-check"></i> 24/7 emergency service</li>
+                            <li><i class="fas fa-check"></i> Priority scheduling</li>
+                        </ul>
+                    </div>
+                    <a href="booking.html" class="btn-outline">Book Now</a>
+                </div>
+            </div>
+
+            <!-- Service-Specific Pricing -->
+            <div class="service-pricing">
+                <h2 class="section-title">Service-Specific Rates</h2>
+                
+                <div class="pricing-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Service</th>
+                                <th>Hourly Rate</th>
+                                <th>Minimum Hours</th>
+                                <th>Parts Included</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><i class="fas fa-tint"></i> Plumbing Services</td>
+                                <td>₹7,999/hour</td>
+                                <td>1 hour</td>
+                                <td>₹4,999 value</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-plug"></i> Electrical Work</td>
+                                <td>₹8,999/hour</td>
+                                <td>1 hour</td>
+                                <td>₹6,999 value</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-snowflake"></i> AC Repair</td>
+                                <td>₹10,999/hour</td>
+                                <td>1 hour</td>
+                                <td>₹9,999 value</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-broom"></i> Home Cleaning</td>
+                                <td>₹4,999/hour</td>
+                                <td>2 hours</td>
+                                <td>N/A</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-shield-alt"></i> Security Installation</td>
+                                <td>₹13,999/setup</td>
+                                <td>1 setup</td>
+                                <td>Basic equipment</td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-lightbulb"></i> Home Automation</td>
+                                <td>₹18,999/setup</td>
+                                <td>1 setup</td>
+                                <td>Basic devices</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Additional Services -->
+            <div class="additional-services">
+                <h2 class="section-title">Additional Services & Charges</h2>
+                
+                <div class="additional-grid">
+                    <div class="additional-card">
+                        <h3><i class="fas fa-clock"></i> After Hours Service</h3>
+                        <p>+25% surcharge for services between 8 PM - 8 AM</p>
+                    </div>
+                    <div class="additional-card">
+                        <h3><i class="fas fa-truck"></i> Emergency Call-Out</h3>
+                        <p>₹4,599 flat fee for immediate response (within 2 hours)</p>
+                    </div>
+                    <div class="additional-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> Distance Charge</h3>
+                        <p>₹45.84/mile for locations beyond 15 miles</p>
+                    </div>
+                    <div class="additional-card">
+                        <h3><i class="fas fa-gift"></i> Senior Discount</h3>
+                        <p>10% off for customers 65+ (with valid ID)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="pricing-faq">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                
+                <div class="faq-item">
+                    <h3>How do you charge for your services?</h3>
+                    <p>We charge by the hour with a minimum time requirement depending on the service type. All pricing is transparent with no hidden fees.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What's included in the hourly rate?</h3>
+                    <p>The hourly rate includes labor, basic diagnostics, and a certain value of parts. Additional parts beyond the included value are charged separately.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Do you offer any discounts?</h3>
+                    <p>Yes, we offer senior discounts (10% off), package deals for multiple services, and seasonal promotions. Contact us for current offers.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What payment methods do you accept?</h3>
+                    <p>We accept cash, credit/debit cards, and mobile payments. Payment is due upon completion of service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Get Started?</h2>
+                <p>Book your service today and experience professional home solutions</p>
+                <a href="booking.html" class="btn-primary">Book Service Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Smart Home Services</h3>
+                    <p>Providing trusted and affordable home solutions since 2020</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +91 7861925654</li>
+                        <li><i class="fas fa-envelope"></i> info@smarthome.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Smart Home Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
