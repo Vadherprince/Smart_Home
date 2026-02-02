@@ -38,5 +38,5 @@ Upload to GitHub Pages:
 1. Create new GitHub repository
 2. Upload all files
 3. Go to Settings → Pages → Select "main" branch → Save
-4. Access at: `https://yourusername.github.io/repository-name`
+4. Access at: `https://github.com/Vadherprince/Smart_Home/tree/master`
 
